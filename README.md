@@ -1,4 +1,4 @@
-# CaveStory-Vita-port
+# CaveStory-Vita-port by Acer-2006
 A fan port of CaveStory+ 
 Cavestory + Steam support is planned in the future after the GOG version is ported
 ## Installation
